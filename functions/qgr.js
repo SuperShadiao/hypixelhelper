@@ -3,6 +3,10 @@ export async function onRequest(context) {
 
     let qqgroup = url.searchParams.get("g");
     let file = url.searchParams.get("file");
+    
+    if(openGroupIdToRealGroupId[qqgroup]) {
+        return Response.redirect("/qgr?g=" + openGroupIdToRealGroupId[qqgroup] + (file ? "&file=" + file : ""));
+    }
 
     if(!file) {
         return context.next();
