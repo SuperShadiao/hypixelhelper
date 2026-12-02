@@ -1,8 +1,16 @@
+const openGroupIdToRealGroupId = {
+    "45603F42798899B9BA95CD9E53D1E106": "728972740"
+}
+
 export async function onRequest(context) {
     const url = new URL(context.request.url);
 
     let qqgroup = url.searchParams.get("g");
     let file = url.searchParams.get("file");
+    
+    if(openGroupIdToRealGroupId[qqgroup]) {
+        return Response.redirect("/qgr?g=" + openGroupIdToRealGroupId[qqgroup] + (file ? "&file=" + file : ""));
+    }
 
     if(!file) {
         return context.next();
