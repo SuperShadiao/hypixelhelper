@@ -9,7 +9,7 @@ export async function onRequest(context) {
     let file = url.searchParams.get("file");
     
     if(openGroupIdToRealGroupId[qqgroup]) {
-        return Response.redirect("/qgr?g=" + openGroupIdToRealGroupId[qqgroup] + (file ? "&file=" + file : ""));
+        return Response.redirect(new URL("/qgr?g=" + openGroupIdToRealGroupId[qqgroup] + (file ? "&file=" + file : ""), url));
     }
 
     if(!file) {
