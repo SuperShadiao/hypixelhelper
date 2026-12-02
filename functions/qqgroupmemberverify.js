@@ -112,7 +112,17 @@ export async function onRequest(context) {
     } else if (!action) {
         const data = await context.env.gv.get(code)
         if(data) {
-            const json = JSON.parse(data)
+            const json0 = JSON.parse(data)
+            const json = json0
+
+            const openGroupIdToRealGroupId = {
+                "45603F42798899B9BA95CD9E53D1E106": "728972740"
+            }
+
+            if(openGroupIdToRealGroupId[json.groupnumber]) {
+                json.groupnumber = openGroupIdToRealGroupId[json.groupnumber]
+            }
+
             const rules = await context.env.ASSETS.fetch(new URL("https://xiaoshadiao.club/sitesources/mds/qgr/" + json.groupnumber + "/rules.md"));
             if(rules.status == 200) {
                 const redirect = new URL("/qgr", context.request.url);
