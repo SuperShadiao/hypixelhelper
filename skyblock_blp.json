@@ -1,0 +1,52 @@
+{
+    "scammers": [
+        {
+            "uuid": "2ae5367089d64d8098fcd14a6bea5d2a",
+            "reason": "Carry ES没付钱跑路了"
+        },
+        {
+            "uuid": "cf51bdbd8ab1469f99644ac3dd5935df",
+            "reason": "[101] [VIP] [fikh head]fikh: give me ur SA set ill give you 75m trust me or dont"
+        }
+    ],
+    "monkeys": [
+        {
+            "uuid": "0f7ab20f8f844dc8adf056c7647eeb31",
+            "reason": "纯猴子 (爆破水晶矿洞)"
+        },
+        {
+            "uuid": "180f0629609d4c48aa678ade9d79497f",
+            "reason": "爆破水晶矿洞钓虫点"
+        },
+        {
+            "uuid": "8364fa50950d447aa30616307cfb22ca",
+            "reason": "爆破水晶矿洞钓虫点"
+        },
+        {
+            "uuid": "5bf52f1507fc4d2f8e2d25fc329d137b",
+            "reason": "'疑似'爆破水晶矿洞钓虫点"
+        },
+        {
+            "uuid": "1f88aae2e890415db83d457997ff514c",
+            "reason": "没爆破水晶矿洞钓虫点"
+        }
+    ],
+    "dungeon": [
+        {
+            "uuid": "2ea6fc4a85f24478ad0b53422c7650e4",
+            "reason": "组团骂人老外"
+        },
+        {
+            "uuid": "48057f2a0eaa4b71b0f4f24aa36dbd0d",
+            "reason": "组团骂人老外"
+        },
+        {
+            "uuid": "7214cc30f5114bfaafd60eb6afb85757",
+            "reason": "组团骂人老外"
+        },
+        {
+            "uuid": "9282cb112d6e43db8b4703dc82430bc9",
+            "reason": "地牢魔怔跳脸哥"
+        }
+    ]
+}

@@ -1,0 +1,134 @@
+/* 页脚样式 - 黄色系配色 */
+footer {
+    background: #FFF8E1;
+    width: 100%;
+    position: relative;
+    box-shadow: 0 -2px 12px rgba(255, 224, 130, 0.3), 0 -1px 3px rgba(255, 224, 130, 0.2);
+    font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    margin: 0;
+    padding: 10px 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    color: #3a2a00;
+    border-top: 1px solid #FFE082;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#main-mody {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#foot-placeholder {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+}
+
+.foot-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 4px;
+}
+
+.foot-container p {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #3a2a00;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.foot-container a {
+    color: #3a2a00;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.foot-container a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+#main-content {
+    display: flex;
+    min-height: calc(100vh);
+    flex-direction: column;
+    margin: 0;
+}
+
+/* 默认电脑端样式 - 横向排列 */
+.text-author {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.text-author-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-decoration {
+    text-decoration: none;
+}
+
+/* 手机端样式 - 纵向排列并保持8px空隙 */
+@media screen and (max-width: 768px) {
+    .text-author {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    footer {
+        padding: 16px 0;
+    }
+    
+    .foot-container p {
+        font-size: 0.85rem;
+    }
+}
+
+/* 深色主题：页脚 */
+html[data-theme='dark'] footer {
+    background: #201e15;
+    color: #f2e4b3;
+    border-top-color: #5c4d1f;
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme='dark'] .foot-container p,
+html[data-theme='dark'] .foot-container a {
+    color: #f2e4b3;
+}
+
+html[data-theme='dark'] .foot-container a:hover {
+    background-color: rgba(255, 207, 77, 0.1);
+}

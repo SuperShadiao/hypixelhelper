@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <script src="/sitesources/js/theme.js"></script>
+    <link rel="stylesheet" href="/sitesources/css/theme.css">
+    <title>小沙雕 - 工具列表</title>
+
+    <!-- metareplacement -->
+    
+    <link rel="stylesheet" href="/sitesources/css/toollist.css">
+
+    <link rel="stylesheet" href="/sitesources/css/_utils/selectbox.css">
+
+    <script src="/sitesources/js/header.js" defer></script>
+    <script src="/sitesources/js/_utils/selectboxgenerator.js" defer></script>
+
+    <style>
+        /* 覆写此页面的 select-card focus 颜色 */
+        .select-card:hover,
+        .select-card:focus {
+            --hover-border: #4abdff !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div id="toollist-container" class="header-offset">
+        <h1>工具列表</h1>
+
+        <div class="select-grid" url="/sitesources/assets/data/toollist.json"></div>
+    </div>
+
+</body>
+
+</html>

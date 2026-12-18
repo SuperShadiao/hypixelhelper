@@ -1,0 +1,19 @@
+{
+    "v":"1.1.6",
+    "ul":[
+        "https://xiaoshadiao.club/skydiao_26_3.jar",
+        "https://github.com/SuperShadiao/skydiao/releases/download/v116/skydiao-1.1.6.jar"      
+    ],
+    "spmv": "2.4.2",
+    "xiaoshadiaoWantMoreSocialXP": true,
+    "gifv": 5,
+
+    "files": {
+        "updater_v2": {
+            "ul": [
+                "https://xiaoshadiao.club/xsdhhupv2.exe"
+            ],
+            "md5": "cd472a15752475a0b3b841e68708131d"
+        }
+    }
+}

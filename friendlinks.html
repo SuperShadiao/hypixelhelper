@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <script src="/sitesources/js/theme.js"></script>
+    <link rel="stylesheet" href="/sitesources/css/theme.css">
+    <!-- <script src="/sitesources/js/index.js"></script> -->
+
+    <title>小沙雕 - 友情链接</title>
+
+    <!-- metareplacement -->
+
+    <link rel="stylesheet" href="/sitesources/css/friendlinks.css">
+
+    <link rel="stylesheet" href="/sitesources/css/_utils/selectbox.css">
+
+    <script src="/sitesources/js/header.js" defer></script>
+    <script src="/sitesources/js/_utils/selectboxgenerator.js" defer></script>
+
+    <style>
+        /* 覆写此页面的 select-card focus 颜色 */
+        .select-card:hover,
+        .select-card:focus {
+            --hover-border: #FF9A9E !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <div id="friendlinks-container" class="header-offset">
+        <h1>友情链接</h1>
+
+        <div class="select-grid" url="/sitesources/assets/data/friendlinks.json"></div>
+
+        <h4 style="color:rgb(36, 184, 134)">想要加入小沙雕嘛, <a href="/qqg" style="text-decoration:none; color: rgb(200, 218, 38)" target="_blank">点击这里</a>!</h1>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,340 @@
+/* 黄色系配色变量 */
+:root {
+    --yellow-primary: #FFB300;
+    --yellow-dark: #FF8F00;
+    --yellow-light: #FFF8E1;
+    --yellow-border: #FFE082;
+    --ink: #3a2a00;
+    --soft-ink: #6d5d00;
+}
+
+header {
+    color: var(--ink);
+    background: #FFF8E1;
+    width: 100%;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 0 2px 12px rgba(255, 224, 130, 0.3), 0 1px 3px rgba(255, 224, 130, 0.2);
+    font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+    overflow: hidden;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    border-bottom: 1px solid #FFE082;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    transition: transform 0.2s ease;
+}
+
+.logo a:hover {
+    transform: scale(1.02);
+}
+
+.logo2 {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.remove-decoration {
+    text-decoration: none;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    color: var(--ink);
+    padding-left: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-container {
+    flex-grow: 1;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin-left: 20px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    position: relative;
+}
+
+.nav-container::-webkit-scrollbar {
+    display: none;
+}
+
+.bararrlist {
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    min-width: max-content;
+}
+
+.bararrlist li {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.bararrlistelements {
+    color: var(--ink);
+    margin: 0 12px;
+    padding: 8px 16px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.bararrlistelements:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 179, 0, 0.2);
+}
+
+.bararrlistelements:active {
+    transform: translateY(0);
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    header {
+        height: 60px;
+    }
+    
+    .logo2 {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .logo-text {
+        font-size: 1.2rem;
+    }
+    
+    .bararrlist {
+        font-size: 0.95rem;
+    }
+    
+    .bararrlistelements {
+        margin: 0 8px;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-container {
+        margin-left: 10px;
+    }
+    
+    .logo-text {
+        font-size: 1rem;
+    }
+    
+    .bararrlistelements {
+        margin: 0 6px;
+        padding: 5px 10px;
+    }
+}
+
+.header-offset {
+    margin-top: 70px;
+}
+
+/* 右侧账号入口 */
+.account-area {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    margin-left: 12px;
+}
+
+.account-login {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--yellow-primary), var(--yellow-dark));
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.account-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 179, 0, 0.35);
+}
+
+.account-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--yellow-primary), var(--yellow-dark));
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(255, 179, 0, 0.35);
+    transition: all 0.2s ease;
+}
+
+.account-avatar:hover {
+    transform: translateY(-2px) scale(1.03);
+}
+
+.account-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .account-avatar {
+        width: 34px;
+        height: 34px;
+        font-size: 0.95rem;
+    }
+
+    .account-login {
+        padding: 6px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+/* 主题切换按钮：跟随系统 / 浅色 / 深色 */
+.theme-switch {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: 12px;
+    padding: 3px;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid var(--yellow-border);
+    border-radius: 999px;
+}
+
+.theme-switch .theme-switch-item {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--soft-ink);
+    background: transparent;
+    border: 0;
+    border-radius: 999px;
+    box-shadow: none;
+    cursor: pointer;
+    transform: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.theme-switch .theme-switch-item svg {
+    width: 17px;
+    height: 17px;
+}
+
+.theme-switch .theme-switch-item:hover,
+.theme-switch .theme-switch-item:active {
+    background: rgba(255, 179, 0, 0.16);
+    color: var(--ink);
+    box-shadow: none;
+    transform: none;
+}
+
+.theme-switch .theme-switch-item.active {
+    background: linear-gradient(135deg, var(--yellow-primary), var(--yellow-dark));
+    color: #241f0a;
+}
+
+@media (max-width: 768px) {
+    .theme-switch {
+        margin-left: 8px;
+        padding: 2px;
+    }
+
+    .theme-switch .theme-switch-item {
+        width: 26px;
+        height: 26px;
+    }
+
+    .theme-switch .theme-switch-item svg {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+/* 深色主题：页头与导航 */
+html[data-theme='dark'] {
+    --yellow-light: #221f17;
+    --yellow-border: #5c4d1f;
+    --ink: #f2e4b3;
+    --soft-ink: #c9b678;
+}
+
+html[data-theme='dark'] header {
+    background: #201e15;
+    border-bottom-color: var(--yellow-border);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme='dark'] .bararrlistelements:hover {
+    background-color: rgba(255, 207, 77, 0.12);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme='dark'] .bararrlistelements:active {
+    background-color: rgba(255, 207, 77, 0.08);
+}
+
+html[data-theme='dark'] .theme-switch {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+html[data-theme='dark'] .account-avatar {
+    border-color: #2a281f;
+}

@@ -1,0 +1,136 @@
+/* 全站深色主题：由 theme.js 在 <html data-theme> 上切换 */
+
+:root {
+    color-scheme: light;
+    --xsd-bg: #ffffff;
+    --xsd-surface: #FFF8E1;
+    --xsd-surface-soft: #fffdf3;
+    --xsd-border: #FFE082;
+    --xsd-ink: #3a2a00;
+    --xsd-soft-ink: #6d5d00;
+    --xsd-accent: #FFB300;
+    --xsd-accent-strong: #FF8F00;
+}
+
+html[data-theme='dark'] {
+    color-scheme: dark;
+    --xsd-bg: #1b1a14;
+    --xsd-surface: #24221a;
+    --xsd-surface-soft: #221f17;
+    --xsd-border: #5c4d1f;
+    --xsd-ink: #f2e4b3;
+    --xsd-soft-ink: #c9b678;
+    --xsd-accent: #FFCF4D;
+    --xsd-accent-strong: #F2B233;
+    /* 兼容页面内联样式里使用的一套旧变量名 */
+    --paper: #1b1a14;
+    --cream: #24221a;
+    --line: #5c4d1f;
+    --yellow: #FFCF4D;
+    --yellow-dark: #F2B233;
+    --yellow-pale: #24221a;
+    --ink: #f2e4b3;
+    --soft-ink: #c9b678;
+    --shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background: var(--xsd-bg);
+    color: var(--xsd-ink);
+}
+
+/* 覆盖页面内联的 body 浅色背景 */
+html[data-theme='dark'] body {
+    background: var(--xsd-bg);
+    color: var(--xsd-ink);
+}
+
+a {
+    color: var(--xsd-accent-strong);
+}
+
+/* 项目 / 关于 / 工具列表 卡片 */
+html[data-theme='dark'] .select-card {
+    background: var(--xsd-surface);
+    border-color: var(--xsd-border);
+    color: var(--xsd-ink);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme='dark'] .select-card:hover,
+html[data-theme='dark'] .select-card:focus {
+    background: color-mix(in srgb, var(--hover-border, #A3D9A5) 16%, var(--xsd-bg));
+    /* 悬停时的高亮色在深色下压暗，避免保留浅色主题的亮边框 */
+    border-color: color-mix(in srgb, var(--hover-border, #A3D9A5) 45%, #1b1a14);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme='dark'] .select-card:active {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme='dark'] .select-image {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* 表单控件 */
+html[data-theme='dark'] input,
+html[data-theme='dark'] select,
+html[data-theme='dark'] textarea {
+    color: var(--xsd-ink);
+    background: #2a281f;
+    border-color: var(--xsd-border);
+}
+
+html[data-theme='dark'] input::placeholder,
+html[data-theme='dark'] textarea::placeholder {
+    color: #7d7358;
+}
+
+/* Markdown 页面（404 / 赞助等） */
+html[data-theme='dark'] pre,
+html[data-theme='dark'] code {
+    background-color: #2b281f;
+    color: var(--xsd-ink);
+}
+
+html[data-theme='dark'] blockquote {
+    color: var(--xsd-soft-ink);
+    border-left-color: #8a7a3d;
+}
+
+html[data-theme='dark'] hr {
+    border-color: var(--xsd-border);
+}
+
+/* 个别页面在小屏下写死了深色标题 */
+html[data-theme='dark'] .page-title {
+    color: var(--xsd-ink);
+}
+
+/* 独立落地页（hh / skydiao）里的硬编码浅色块 */
+html[data-theme='dark'] .feature,
+html[data-theme='dark'] .gallery-item {
+    background: var(--xsd-surface);
+}
+
+html[data-theme='dark'] .button.ghost:hover {
+    background: #2a281f;
+}
+
+html[data-theme='dark'] .button.primary:hover {
+    color: #1b1a14;
+}
+
+html[data-theme='dark'] .warning-bottom {
+    color: #ff8a80 !important;
+}
+
+html[data-theme='dark'] #result {
+    color: var(--xsd-ink);
+}
+
+/* 滚动条跟随主题 */
+html[data-theme='dark'] {
+    scrollbar-color: #5c4d1f #1b1a14;
+}

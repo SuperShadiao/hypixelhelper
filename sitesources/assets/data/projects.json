@@ -1,0 +1,30 @@
+[
+    {
+        "href": "/hh",
+        "title": "Hypixel Helper",
+        "desc": "一个强大的，专门为Hypixel打造的辅助Mod。提供各种各样的功能，例如战绩查询，QoL功能，还有些自动化功能！ovo",
+        "imgSrc": "/xsdv2.png",
+        "alt": "Hypixel Helper"
+    },
+    {
+        "href": "https://github.com/SuperShadiao/XiaoShadiao-Obfuscator",
+        "title": "XiaoShadiao Obfuscator",
+        "desc": "一个用于混淆Java字节码的工具，帮助保护您的Java代码awa",
+        "imgSrc": "/xsdv2.png",
+        "alt": "XiaoShadiao Obfuscator"
+    },
+    {
+        "href": "/hhmt",
+        "title": "HHMod Translation Project",
+        "desc": "一个帮助Hypixel Helper Mod翻译的Crowdin项目",
+        "imgSrc": "/xsdv2.png",
+        "alt": "HHMod Translation Project"
+    },
+    {
+        "href": "https://5ixsd.top/skydiao",
+        "title": "SkyDiao",
+        "desc": "一个基于MC 26.3 Fabric开发的Hypixel Skyblock Mod, 目前正在迁移Hypixel Helper Mod的部分Skyblock功能, 今后就在这里开启新的Skyblock之旅吧!",
+        "imgSrc": "/xsdv2.png",
+        "alt": "SkyDiao"
+    }
+]
